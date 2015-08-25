@@ -1,3 +1,6 @@
+## Network
+We can define a network recursively as _consisting of two or more nodes connected by a physical link_, or _as two or more networks connected by a node_.
+
 ## Link
 Physical medium by which computers/nodes connected.
 - Point to point (between a pair)
