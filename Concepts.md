@@ -1,10 +1,10 @@
 ## Link
 Physical medium by which computers/nodes connected.
 - Point to point (between a pair)
-- Multiple access (> 2 nodes share a single link)
+- Multiple access (> 2 nodes share a single link, but also limited by size)
 
 ## Switched Network
-A set of _forwarding nodes_ (routers) that are organized in a systematic way.
+A set of _forwarding nodes_ (switches) that are organized in a systematic way.
 
 ### Circuit Switched Network
 Mainly employed by the telephone system.
@@ -17,3 +17,11 @@ Used for majority of computer networks.
 It uses _store-and-forward_ strategy. Each node in a _store-and-forward_ network first receives a complete packet over some link, stores the packet in its internal memory (pay attention to memory limitation), and then forwards the complete packet to the next node.
 
 The major reason for using packet switching rather than circuit switching in a computer network is **efficiency**!
+
+## Cloud
+Any type of network. (P2P, multiple-access link or switched network).
+It distinguishes the nodes inside a cloud and nodes outside of a cloud.
+Nodes(switches) inside a cloud play the role of implementing the network, their sole function is to store and forward packets. Nodes outside a cloud play the role of using the network, so they are commonly called hosts, and they support users and run applications.
+
+## Router/Gateway
+A node that is connected to two or more networks/clouds, it plays much the same role as a switch.
