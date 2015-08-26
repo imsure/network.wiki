@@ -28,3 +28,6 @@ Nodes(switches) inside a cloud play the role of implementing the network, their 
 
 ## Router/Gateway
 A node that is connected to two or more networks/clouds, it plays much the same role as a switch.
+
+## Multiplexing
+A system resource is shared among multiple users.
