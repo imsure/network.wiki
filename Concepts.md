@@ -31,3 +31,5 @@ A node that is connected to two or more networks/clouds, it plays much the same 
 
 ## Multiplexing
 A system resource is shared among multiple users.
+
+## Statistical Multiplexing
