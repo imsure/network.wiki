@@ -6,6 +6,11 @@ The final exam will be all about the materials covered in 2nd half of semester, 
 
 ## About the reading report
 
+Remember:
+* Only talk about ONE point.
+* Go directly to what you think.
+* Try to argue your points given reasons.
+
 For a particular paper, you may discuss:
 * How would you do differently?
 * Is there something missing in the paper?
@@ -21,7 +26,7 @@ If no feedbacks received in two weeks after due date, feel free to come to profe
 Conceptually, everyone has his/her own server/router. This is done by running certain software on your laptop that can receive packets from the router and send commands to the router to tell it how to do with the packet.
 
 ### 1st project
-It is about routing packets within a single router.
+It is about routing packets within a single router. Need to understand/parse TCP/IP headers.
 
 The hardest thing is the learning curve of understanding protocol specs, figuring out how to deal with packets. If you get one packet delivering working, the rest is simple.
 
