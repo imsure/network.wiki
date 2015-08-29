@@ -35,3 +35,4 @@ A system resource is shared among multiple users.
 ## Statistical Multiplexing
 - Physical link is shared over time, like STDM;
 - Unlike STDM, data is transmitted from each flow on demand rather than during a predetermined time slot.
+- Defines an upper bound on the size of the block of data (_**packet**_) that each flow is permitted to transmit at a given time.
