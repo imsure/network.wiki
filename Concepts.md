@@ -33,3 +33,5 @@ A node that is connected to two or more networks/clouds, it plays much the same 
 A system resource is shared among multiple users.
 
 ## Statistical Multiplexing
+- Physical link is shared over time, like STDM;
+- Unlike STDM, data is transmitted from each flow on demand rather than during a predetermined time slot.
