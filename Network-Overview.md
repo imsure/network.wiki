@@ -12,9 +12,13 @@
   * packet(fixed size of the block of dat) switch, everyone gets its chance to deliver packet, packets maybe interleaved, get assembled together on the destination.
   * efficiency is a key requirement for computer networks, this leads to packet switching as as the strategy of choice.
 - Support for Common Services
-  * identify the right set of common services used by network applications
+  * challenge is to identify the right set of common services used by network applications
   * hide the complexity of the network from applications without overly constraining application designer.
-
+  * views the network as providing logical channels over which application-level processes can communicate with each other. Challenge is to recognize what functionality the channels should provide to applications. like TCP or UDP? Usually a network provides a variety of channels to meet application needs.
+- Reliability
+  * bit errors over physical links
+  * a complete packet is lost by the network
+  * failure at node and link level. e.g. physical link is cut, computers down
 
 ## Conclusion of requirements
 - Requirements change over time, so as network technologies!
